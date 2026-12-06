@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+server.js
+
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+
+# Persistent local runtime store & uploads
+data/
+uploads/
+
+# Test & automation artifacts
+.playwright-cli/
+*.log
+.DS_Store

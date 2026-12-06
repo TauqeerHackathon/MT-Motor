@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#F7F8FA" />
+  <rect x="0" y="340" width="640" height="140" fill="#EDEFF3" />
+  <ellipse cx="320" cy="342" rx="220" ry="18" fill="#18232F" fill-opacity="0.08" />
+  <path
+    d="M118 308h26c6-24 28-40 54-40s48 16 54 40h136c6-24 28-40 54-40s48 16 54 40h26c14 0 24-10 24-24v-30c0-16-10-28-26-34l-58-18-48-56c-14-16-34-26-56-26H246c-22 0-42 10-56 26l-44 52-40 16c-14 6-22 18-22 34v36c0 14 10 24 24 24h10Z"
+    fill="#18232F"
+    fill-opacity="0.1"
+    stroke="#18232F"
+    stroke-opacity="0.35"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M214 210h212l-36-42c-8-10-20-16-34-16H268c-14 0-26 6-34 16l-20 42Z"
+    fill="#FFFFFF"
+    fill-opacity="0.8"
+    stroke="#18232F"
+    stroke-opacity="0.28"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <line x1="322" y1="152" x2="322" y2="210" stroke="#18232F" stroke-opacity="0.28" stroke-width="3" />
+  <circle cx="198" cy="308" r="36" fill="#FFFFFF" stroke="#18232F" stroke-opacity="0.4" stroke-width="5" />
+  <circle cx="198" cy="308" r="16" fill="#18232F" fill-opacity="0.16" />
+  <circle cx="442" cy="308" r="36" fill="#FFFFFF" stroke="#18232F" stroke-opacity="0.4" stroke-width="5" />
+  <circle cx="442" cy="308" r="16" fill="#18232F" fill-opacity="0.16" />
+  <line x1="256" y1="250" x2="386" y2="250" stroke="#B51224" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round" />
+</svg>

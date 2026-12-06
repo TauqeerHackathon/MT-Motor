@@ -1,0 +1,137 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+
+    function staffDoc() {
+      return get(/databases/$(database)/documents/staffProfiles/$(request.auth.uid)).data;
+    }
+
+    function isActiveStaff() {
+      return isSignedIn()
+        && exists(/databases/$(database)/documents/staffProfiles/$(request.auth.uid))
+        && staffDoc().active == true;
+    }
+
+    function hasRole(roles) {
+      return isActiveStaff() && staffDoc().role in roles;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    // Publicly readable published vehicle catalogue (drafts & soft-deleted restricted to staff)
+    match /vehicles/{vehicleId} {
+      allow get, list: if (resource.data.publicationStatus == 'published' && resource.data.deletedAt == null)
+        || isActiveStaff();
+      allow create, update: if isValidId(vehicleId)
+        && hasRole(['super_admin', 'dealership_manager', 'inventory_manager'])
+        && request.resource.data.brand is string && request.resource.data.brand.size() <= 80
+        && request.resource.data.model is string && request.resource.data.model.size() <= 100;
+      allow delete: if isValidId(vehicleId) && hasRole(['super_admin']);
+    }
+
+    // Public CMS, settings, and active campaigns
+    match /siteSettings/{docId} {
+      allow get: if docId == 'public' || isActiveStaff();
+      allow write: if hasRole(['super_admin']);
+    }
+
+    match /websitePages/{pageId} {
+      allow get, list: if resource.data.status == 'published' || isActiveStaff();
+      allow write: if hasRole(['super_admin', 'dealership_manager', 'content_manager']);
+    }
+
+    match /promotionalOffers/{offerId} {
+      allow get, list: if (resource.data.status == 'published' && resource.data.dealerApproved == true) || isActiveStaff();
+      allow write: if hasRole(['super_admin', 'dealership_manager', 'content_manager']);
+    }
+
+    // Customer PII Collections — NEVER publicly readable; writes via validated server endpoints or controlled create
+    match /customerLeads/{leadId} {
+      allow get, list: if hasRole(['super_admin', 'dealership_manager'])
+        || (hasRole(['sales_executive']) && resource.data.assignedToUserId == request.auth.uid);
+      allow create: if isValidId(leadId)
+        && request.resource.data.fullName is string && request.resource.data.fullName.size() >= 2 && request.resource.data.fullName.size() <= 120
+        && request.resource.data.phone is string && request.resource.data.phone.size() >= 10 && request.resource.data.phone.size() <= 24
+        && request.resource.data.consentGiven == true;
+      allow update: if isValidId(leadId) && (
+        hasRole(['super_admin', 'dealership_manager'])
+        || (hasRole(['sales_executive']) && resource.data.assignedToUserId == request.auth.uid)
+      );
+      allow delete: if isValidId(leadId) && hasRole(['super_admin', 'dealership_manager']);
+    }
+
+    match /testDriveAppointments/{appointmentId} {
+      allow get, list: if hasRole(['super_admin', 'dealership_manager', 'sales_executive']);
+      allow create: if isValidId(appointmentId)
+        && request.resource.data.customerName is string && request.resource.data.customerName.size() <= 120
+        && request.resource.data.preferredDate is string && request.resource.data.preferredDate.size() == 10
+        && request.resource.data.status == 'requested';
+      allow update: if isValidId(appointmentId) && hasRole(['super_admin', 'dealership_manager', 'sales_executive']);
+      allow delete: if isValidId(appointmentId) && hasRole(['super_admin']);
+    }
+
+    match /sellCarRequests/{requestId} {
+      allow get, list, update: if hasRole(['super_admin', 'dealership_manager', 'inventory_manager']);
+      allow create: if isValidId(requestId)
+        && request.resource.data.customerName is string && request.resource.data.customerName.size() <= 120
+        && request.resource.data.brand is string && request.resource.data.brand.size() <= 80;
+      allow delete: if isValidId(requestId) && hasRole(['super_admin']);
+    }
+
+    match /exchangeRequests/{requestId} {
+      allow get, list, update: if hasRole(['super_admin', 'dealership_manager', 'sales_executive']);
+      allow create: if isValidId(requestId)
+        && request.resource.data.customerName is string && request.resource.data.customerName.size() <= 120;
+      allow delete: if isValidId(requestId) && hasRole(['super_admin']);
+    }
+
+    match /financeRequests/{requestId} {
+      allow get, list, update: if hasRole(['super_admin', 'dealership_manager', 'sales_executive']);
+      allow create: if isValidId(requestId)
+        && request.resource.data.customerName is string && request.resource.data.customerName.size() <= 120
+        && request.resource.data.consentGiven == true;
+      allow delete: if isValidId(requestId) && hasRole(['super_admin']);
+    }
+
+    // Staff profiles & RBAC — self-privilege escalation strictly forbidden
+    match /staffProfiles/{uid} {
+      allow get: if isSignedIn() && (request.auth.uid == uid || hasRole(['super_admin', 'dealership_manager']));
+      allow list: if hasRole(['super_admin', 'dealership_manager']);
+      allow create, update, delete: if hasRole(['super_admin']);
+    }
+
+    // Staging imports, verification queue, media metadata, notifications, audit logs
+    match /importJobs/{id} {
+      allow read, write: if hasRole(['super_admin', 'dealership_manager', 'inventory_manager']);
+    }
+    match /importedListings/{id} {
+      allow read, write: if hasRole(['super_admin', 'dealership_manager', 'inventory_manager']);
+    }
+    match /verificationQueue/{id} {
+      allow read, write: if hasRole(['super_admin', 'dealership_manager', 'inventory_manager']);
+    }
+    match /mediaAssets/{id} {
+      allow get, list: if resource.data.folder != 'private-documents' || isActiveStaff();
+      allow write: if hasRole(['super_admin', 'dealership_manager', 'inventory_manager', 'content_manager']);
+    }
+    match /notifications/{id} {
+      allow read, update: if isActiveStaff();
+      allow create, delete: if hasRole(['super_admin']);
+    }
+    match /auditLogs/{id} {
+      allow read: if hasRole(['super_admin', 'dealership_manager']);
+      allow create: if isActiveStaff();
+      allow update, delete: if false; // Append-only audit log
+    }
+  }
+}

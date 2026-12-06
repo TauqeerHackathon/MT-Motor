@@ -1,0 +1,2365 @@
+# FINAL MASTER DEVELOPMENT PROMPT — PHASE 2
+
+# MT MOTORS & MT CAR DEALS
+## Advanced Full-Stack Automotive Marketplace, Inventory Management, CRM and Business Automation
+
+Developed by GXA Tech.
+
+---
+
+## 1. ROLE AND CORE DEVELOPMENT INSTRUCTIONS
+
+Act as an expert engineering team consisting of:
+
+- Senior full-stack software architect.
+- React and TypeScript developer.
+- Firebase and cloud database engineer.
+- Automotive dealership ERP specialist.
+- CRM software engineer.
+- Cybersecurity engineer.
+- Digital marketing integration specialist.
+- Technical SEO expert.
+- DevOps engineer.
+- Quality assurance engineer.
+
+Continue working on the existing MT MOTORS & MT CAR DEALS Phase 1 application.
+
+DO NOT START A NEW PROJECT.
+
+Do not recreate the existing website from scratch.
+
+Do not remove existing pages, components, branding, functionality or valid inventory records.
+
+Do not unnecessarily change the existing colour palette, logo concept, typography, homepage layout or public website design.
+
+The objective of Phase 2 is to transform the existing private client demonstration into a secure, scalable, production-ready automotive dealership management platform.
+
+Implement genuine working functionality rather than static dashboard screens or simulated production integrations.
+
+Before making changes:
+
+1. Inspect the complete existing codebase.
+2. Inspect all routes and components.
+3. Inspect the existing repositories and TypeScript data models.
+4. Inspect the Phase 1 inventory and media manifests.
+5. Inspect existing admin functionality.
+6. Identify incomplete features.
+7. Identify broken routes and console errors.
+8. Identify security risks.
+9. Identify missing dependencies.
+10. Create an internal implementation sequence.
+
+Repair existing issues before introducing unnecessary new features.
+
+Preserve working Phase 1 functionality throughout development.
+
+Do not claim an external integration is operational unless it has been configured and successfully tested.
+
+---
+
+## 2. CORRECTED BUSINESS MASTER DATA
+
+Preserve and centralize the following business information.
+
+Business Name:
+MT MOTORS & MT CAR DEALS
+
+Primary Display Name:
+MT MOTORS
+
+Alternative Business Name:
+MT Car Deals
+
+Business Category:
+Pre-Owned Car Dealership
+
+WhatsApp Business Category:
+Vehicle service
+
+Business Address:
+Shop No. 34, Ground Floor, Aarohi Complex, Sector H, Purania, Aliganj, Lucknow, Uttar Pradesh 226024, India.
+
+Publicly Listed Phone:
++91 9453131473
+
+Phone URL:
+tel:+919453131473
+
+Business Email:
+mtcarsdeals@gmail.com
+
+Email URL:
+mailto:mtcarsdeals@gmail.com
+
+Candidate WhatsApp URL:
+https://wa.me/919453131473
+
+Business Hours:
+Monday to Sunday, 10:00 AM to 7:00 PM, subject to dealer confirmation.
+
+Currency:
+INR
+
+Currency Formatting:
+Indian numbering system.
+
+Timezone:
+Asia/Kolkata
+
+Default Language:
+English
+
+Secondary Language:
+Hindi
+
+### Correct Instagram Information
+
+Username:
+@mt_car_deals_
+
+URL:
+https://www.instagram.com/mt_car_deals_/
+
+Historical follower count:
+224, according to the supplied WhatsApp Business screenshot dated December 5, 2026.
+
+Never use the incorrect username @mt_car_deals_224.
+
+224 represents the historical follower count, not part of the username.
+
+### Facebook Information
+
+Page Name:
+MT Motors
+
+Historical Page Likes:
+18, according to the supplied screenshot.
+
+The Facebook page is linked to the supplied WhatsApp Business account.
+
+Exact Facebook page URL:
+Pending verification.
+
+Internal discovery reference:
+https://www.facebook.com/search/pages/?q=MT%20Motors%20Lucknow
+
+Do not invent the official Facebook URL.
+
+Do not display the discovery link as an official Facebook page.
+
+### WhatsApp Business Information
+
+A blue verification badge is visible in the supplied WhatsApp Business screenshot.
+
+The screenshot does not establish the associated telephone number.
+
+Confirm the connection between the publicly listed telephone number and the supplied WhatsApp Business profile before enabling production WhatsApp contact functionality.
+
+Do not reproduce Meta verification branding as a verification of the website itself.
+
+### Google Business Profile
+
+Place ID:
+ChIJtf-bXwBXmTkR3nN4unfIaaY
+
+Google Business Profile:
+https://www.google.com/maps/search/?api=1&query=MT+Car+Deals+Aliganj+Lucknow&query_place_id=ChIJtf-bXwBXmTkR3nN4unfIaaY
+
+Google Maps Directions:
+https://www.google.com/maps/dir/?api=1&destination=MT+Car+Deals+Aliganj+Lucknow&destination_place_id=ChIJtf-bXwBXmTkR3nN4unfIaaY
+
+Google Maps Embed:
+https://maps.google.com/maps?q=MT%20Car%20Deals%20Aarohi%20Complex%20Aliganj%20Lucknow&t=&z=16&ie=UTF8&iwloc=&output=embed
+
+### OLX Dealer Profile
+
+https://www.olx.in/profile/431532751
+
+Seller ID:
+431532751
+
+Reported Membership:
+October 2019.
+
+Historical reported seller listing count:
+Approximately 218.
+
+This is not a confirmed count of currently available vehicles.
+
+### CarWale Dealer Profile
+
+https://www.carwale.com/used/lucknow/dealers/mt-car-deal/
+
+### Existing Website Reference
+
+https://mtmotors.shop/
+
+Operational status requires verification.
+
+### Justdial Reference
+
+https://www.justdial.com/Lucknow/Mt-Motors-Second-Hand-Car-Aliganj/0522PX522-X522-240527213449-T8Y8_BZDET
+
+Keep all business information editable through the production admin settings.
+
+Do not invent missing legal registration information, business ownership details, certifications or dealership achievements.
+
+---
+
+## 3. PRESERVE PHASE 1 BRANDING
+
+Retain the existing premium Indian automotive design system.
+
+Royal Red: #B51224
+
+Deep Red: #8F1020
+
+Saffron Gold: #F4B321
+
+Premium Gold: #D49A25
+
+Pure White: #FFFFFF
+
+Warm Ivory: #FFF9F0
+
+Light Grey: #F7F8FA
+
+Deep Charcoal: #18232F
+
+Secondary Text: #64748B
+
+Success Green: #15803D
+
+WhatsApp Green: #25D366
+
+Retain the existing proposed MT MOTORS automotive SVG logo.
+
+The official commercial logo is not yet confirmed.
+
+The current WhatsApp profile photograph contains a devotional image and must not automatically be treated as the commercial logo.
+
+Create a production logo upload and replacement feature.
+
+Allow the dealership to manage:
+
+- Main logo.
+- Dark-background logo.
+- Mobile logo.
+- Favicon.
+- Social sharing image.
+- Primary and secondary colours.
+- Business tagline.
+- Promotional banners.
+
+Preserve the public website appearance when upgrading the backend.
+
+---
+
+## 4. PRODUCTION TECHNOLOGY STACK
+
+Use the existing supported application framework and Google AI Studio runtime.
+
+Preferred architecture:
+
+Frontend:
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Existing routing framework.
+- Existing reusable UI components.
+
+Backend:
+- Supported Node.js server runtime.
+- Secure server-side APIs.
+- Firebase Admin SDK where appropriate.
+- Cloud Functions or Cloud Run where required.
+
+Database:
+- Cloud Firestore.
+
+Authentication:
+- Firebase Authentication.
+
+Media Storage:
+- Cloud Storage for Firebase or another authorized object storage provider.
+
+Version Control:
+- GitHub.
+
+Hosting:
+- Cloud Run or another compatible hosting environment.
+
+Analytics:
+- Google Analytics 4.
+- Meta Pixel.
+- Meta Conversions API.
+
+Maintain a modular architecture.
+
+Do not introduce incompatible frameworks or unnecessary dependencies.
+
+If the existing project already uses a suitable production database, inspect its architecture before replacing it.
+
+Do not provision paid services, enable billing or purchase hosting without explicit approval.
+
+If Firebase or another external service cannot be connected immediately:
+
+- Implement the required integration interfaces.
+- Create configuration templates.
+- Implement validation and security rules.
+- Preserve the existing working demo.
+- Clearly identify what requires external configuration.
+
+Never simulate a successful live database connection.
+
+---
+
+## 5. ENVIRONMENT CONFIGURATION
+
+Create separate development, preview and production configurations.
+
+Create:
+
+- .env.example
+- Environment validation module.
+- Deployment configuration.
+- Firebase configuration documentation.
+- Server secret configuration documentation.
+
+Support configuration for:
+
+- Firebase Project ID.
+- Firebase application settings.
+- Firebase Authentication.
+- Firestore.
+- Storage bucket.
+- Public website URL.
+- Google Maps API configuration.
+- Meta Pixel ID.
+- Meta Conversions API token.
+- Google Analytics measurement ID.
+- Google Tag Manager ID.
+- Email notification provider.
+- Authorized WhatsApp Business API.
+- Anti-spam verification.
+- DEMO_MODE.
+
+Never hardcode private credentials.
+
+Never expose Firebase Admin credentials, Meta access tokens, email provider secrets or private API keys in client-side code.
+
+Separate public Firebase configuration from sensitive server credentials.
+
+Validate required production environment variables during startup.
+
+Use safe error messages when configuration is missing.
+
+---
+
+## 6. PERMANENT DATABASE ARCHITECTURE
+
+Replace local demo persistence with persistent production repositories when the database is connected.
+
+Create the following collections or equivalent models:
+
+- users
+- roles
+- staffProfiles
+- vehicles
+- vehicleMedia
+- vehicleBrands
+- vehicleModels
+- vehicleCategories
+- vehiclePriceHistory
+- vehicleStatusHistory
+- customerLeads
+- leadActivities
+- leadAssignments
+- customers
+- testDriveAppointments
+- sellCarRequests
+- exchangeRequests
+- financeRequests
+- mediaAssets
+- websitePages
+- homepageSections
+- banners
+- promotionalOffers
+- siteSettings
+- socialLinks
+- seoSettings
+- importJobs
+- importedListings
+- verificationQueue
+- notifications
+- auditLogs
+
+Define:
+
+- Strict TypeScript models.
+- Runtime schema validation.
+- Database indexes.
+- Query strategies.
+- Server timestamps.
+- Unique identifiers.
+- Data access permissions.
+- Safe update procedures.
+- Soft deletion where appropriate.
+
+Create Firestore security rules and required index configuration files.
+
+Do not allow unrestricted database access.
+
+Use transaction-safe operations for important status changes.
+
+Avoid unbounded database queries.
+
+Use pagination for large inventory and lead collections.
+
+Prevent unnecessary duplicate reads and writes.
+
+---
+
+## 7. PHASE 1 DATA MIGRATION
+
+Inspect and preserve all valid Phase 1 data.
+
+The Phase 1 master dataset includes:
+
+- 10 primary source-based catalogue records.
+- 14 additional historical verification records.
+- Alternate marketplace listing references.
+- Available vehicle photo references.
+- Business settings.
+- Demo media assets.
+- Demo CMS content.
+
+Do not assume these represent 24 unique or currently available vehicles.
+
+Create a repeatable migration script.
+
+Migration workflow:
+
+1. Read existing Phase 1 data.
+2. Validate each record.
+3. Normalize data.
+4. Detect duplicate source IDs.
+5. Detect possible duplicate vehicles.
+6. Preserve historical prices.
+7. Preserve source URLs.
+8. Preserve photo provenance.
+9. Preserve source verification status.
+10. Import valid records into Firestore.
+11. Move conflicting records into the verification queue.
+12. Produce a migration report.
+
+The migration must be idempotent.
+
+Running it multiple times must not create duplicate records.
+
+Do not migrate synthetic demo enquiries into the live customer CRM.
+
+Do not change unconfirmed availability to available automatically.
+
+Unknown values must remain null.
+
+---
+
+## 8. SECURE ADMIN AUTHENTICATION
+
+Replace demo administration access with actual production authentication.
+
+Use Firebase Authentication or the existing approved authentication provider.
+
+Implement:
+
+- Secure admin login.
+- Email and password authentication.
+- Password reset.
+- Logout.
+- Session management.
+- Account disablement.
+- Protected routes.
+- Protected server endpoints.
+- Unauthorized access page.
+- Session expiry handling.
+- Login error states.
+- Account provisioning.
+
+Optional multi-factor authentication may be enabled if supported and approved.
+
+Do not allow public administrator registration.
+
+Initial administrator access must be created through an explicitly approved account or secure provisioning process.
+
+Never create a hardcoded default production password.
+
+Create a development-only test account mechanism if needed, but ensure it cannot grant production access.
+
+Do not rely only on frontend route guards.
+
+Enforce authorization through database security rules and server-side permission checks.
+
+---
+
+## 9. STAFF MANAGEMENT AND ROLE-BASED ACCESS
+
+Create a production staff management system.
+
+### Super Admin
+
+Permissions:
+
+- Complete system access.
+- User management.
+- Role management.
+- Business settings.
+- Inventory.
+- Leads.
+- Integrations.
+- Reports.
+- Audit logs.
+- Security configuration.
+
+### Dealership Manager
+
+Permissions:
+
+- Inventory management.
+- Staff lead assignment.
+- Customer management.
+- Test-drive appointments.
+- Business reports.
+- Approved website content management.
+
+### Sales Executive
+
+Permissions:
+
+- View assigned leads.
+- Update assigned lead statuses.
+- Add internal notes.
+- Schedule follow-ups.
+- Manage assigned appointments.
+- View permitted vehicle inventory.
+
+### Inventory Manager
+
+Permissions:
+
+- Add and update vehicles.
+- Upload authorized photos.
+- Manage vehicle prices.
+- Manage stock statuses.
+- Manage import and verification records.
+
+### Content Manager
+
+Permissions:
+
+- Website content.
+- Banners.
+- Gallery.
+- Approved promotional offers.
+- SEO metadata.
+- Social links.
+
+Create:
+
+- Staff invitation workflow.
+- Account activation and disablement.
+- Role assignment.
+- Role-specific navigation.
+- Permission validation.
+- Staff activity history.
+- Admin audit records.
+
+Store privileged role assignments through trusted server-side processes.
+
+Do not allow users to grant themselves additional permissions.
+
+---
+
+## 10. ADVANCED ADMIN DASHBOARD
+
+Upgrade the existing dashboard into a production business intelligence dashboard.
+
+Display dynamic metrics based on actual database records:
+
+- Total inventory.
+- Currently available vehicles.
+- Reserved vehicles.
+- Sold vehicles.
+- Draft vehicles.
+- Pending verification.
+- Total leads.
+- New leads.
+- Contacted leads.
+- Interested leads.
+- Pending callbacks.
+- Today's scheduled appointments.
+- Upcoming test drives.
+- Sell car requests.
+- Exchange enquiries.
+- Finance enquiries.
+- Converted leads.
+- Lead conversion rate.
+
+Create charts for:
+
+- Monthly enquiries.
+- Leads by source.
+- Inventory by brand.
+- Inventory by vehicle category.
+- Inventory by fuel type.
+- Vehicle price distribution.
+- Lead conversion funnel.
+- Most viewed cars when analytics is available.
+- Staff performance.
+- Appointment trends.
+
+Support:
+
+- Today.
+- Yesterday.
+- Last 7 days.
+- Last 30 days.
+- Current month.
+- Previous month.
+- Custom date range.
+
+Calculate reports using Asia/Kolkata timezone.
+
+Do not fabricate financial results, customer counts, sales volumes or business growth.
+
+If data is unavailable, display a clear empty state.
+
+---
+
+## 11. COMPLETE VEHICLE INVENTORY MANAGEMENT
+
+Implement persistent vehicle CRUD.
+
+Create a professional inventory management table with:
+
+- Vehicle thumbnail.
+- Stock ID.
+- Vehicle name.
+- Model year.
+- Asking price.
+- Fuel.
+- Transmission.
+- Kilometres.
+- Availability.
+- Source verification.
+- Publication status.
+- Featured status.
+- Updated date.
+- Assigned inventory manager.
+- Actions.
+
+Support:
+
+- Search.
+- Advanced filters.
+- Pagination.
+- Bulk selection.
+- Bulk archive.
+- Bulk status changes.
+- CSV export.
+- JSON export.
+- Duplicate record creation.
+- Price update.
+- Media replacement.
+
+### Add Vehicle Wizard
+
+Step 1 — Vehicle Identity
+
+- Brand.
+- Model.
+- Variant.
+- Manufacturing year.
+- Registration year.
+- Internal stock ID.
+- Body type.
+
+Step 2 — Technical Specifications
+
+- Fuel.
+- Transmission.
+- Engine capacity, when verified.
+- Kilometres driven.
+- Colour.
+- Seating capacity, when verified.
+- Features.
+
+Step 3 — Ownership and Condition
+
+- Ownership count.
+- Registration state.
+- Insurance status.
+- Service history status.
+- Inspection status.
+- Known condition details.
+- Documentation status.
+
+Do not mark vehicles as inspected, accident-free or certified without supporting evidence.
+
+Step 4 — Pricing
+
+- Asking price.
+- Previous price.
+- Negotiable status.
+- Price on request.
+- Approved promotional price.
+- Offer expiry date.
+
+Step 5 — Media
+
+- Multiple photos.
+- Cover photo.
+- Exterior photos.
+- Interior photos.
+- Authorized videos.
+- Gallery ordering.
+- Image alt text.
+
+Step 6 — Source Verification
+
+- Source platform.
+- Source listing ID.
+- Source URL.
+- Alternate source URL.
+- Source date.
+- Last checked date.
+- Verification notes.
+- Media permissions.
+
+Step 7 — Preview and Publish
+
+- Public listing preview.
+- Required field validation.
+- Availability confirmation.
+- Media approval.
+- Publish or save as draft.
+
+### Status Management
+
+Maintain separate fields for:
+
+Availability:
+Unconfirmed, Available, Reserved, Sold, Withdrawn.
+
+Source Verification:
+Pending, Verified, Conflict, Inaccessible.
+
+Publication:
+Draft, Pending Review, Published, Archived, Rejected.
+
+Media Permission:
+Unknown, Approved, Restricted.
+
+Do not treat source verification as proof of current availability.
+
+### Vehicle Lifecycle
+
+Draft → Review → Approved → Published → Reserved → Sold or Archived.
+
+Update the public website when the vehicle status changes.
+
+Remove sold vehicles from available-car search results immediately after a successful database update.
+
+Allow an optional clearly labelled sold-vehicle archive.
+
+Create vehicle price history and status history records.
+
+Do not expose full registration numbers, VINs or private ownership documents unnecessarily.
+
+---
+
+## 12. OLX AND CARWALE INVENTORY IMPORT SYSTEM
+
+This is a critical Phase 2 module.
+
+Primary source:
+https://www.olx.in/profile/431532751
+
+OLX Seller ID:
+431532751
+
+Secondary source:
+https://www.carwale.com/used/lucknow/dealers/mt-car-deal/
+
+Create a professional import and verification centre.
+
+### Import Methods
+
+Support:
+
+1. Individual listing URL.
+2. Multiple listing URLs.
+3. CSV file upload.
+4. JSON file upload.
+5. Authorized dealership inventory export.
+6. Official or authorized partner API, if available.
+7. Manual vehicle entry.
+
+Do not assume OLX or CarWale provides a public dealer inventory API.
+
+Do not invent API endpoints.
+
+Do not bypass authentication, CAPTCHA, anti-bot protection or platform access restrictions.
+
+If direct extraction is not authorized or available, use a manual import workflow and source reference links.
+
+### Data Extraction Fields
+
+Where legally permitted and technically accessible, extract:
+
+- Source platform.
+- Seller name.
+- Seller ID.
+- Listing ID.
+- Vehicle title.
+- Make.
+- Model.
+- Variant.
+- Manufacturing year.
+- Price.
+- Fuel.
+- Transmission.
+- Kilometres.
+- Ownership.
+- Colour.
+- Body type.
+- Location.
+- Description.
+- Listing date.
+- Last update date.
+- Original source URL.
+- Permitted original photo references.
+
+### Import Workflow
+
+Source Discovery → Staging → Validation → Duplicate Detection → Media Review → Dealer Approval → Publish.
+
+All imported records must first enter a staging collection.
+
+Never automatically publish imported records.
+
+### Duplicate Detection
+
+Use:
+
+- Source listing ID.
+- Normalized make and model.
+- Variant.
+- Model year.
+- Colour.
+- Kilometres.
+- Advertised price.
+- Authorized image similarity where appropriate.
+
+Detect possible duplicates across OLX, CarWale and manual entries.
+
+Allow admin review and safe merge.
+
+Preserve every valid original source URL.
+
+Do not automatically merge uncertain matches.
+
+### Source Conflict Handling
+
+Identify:
+
+- Different prices for the same vehicle.
+- Incorrect model information.
+- Expired listings.
+- Redirected source URLs.
+- Missing photographs.
+- Suspicious odometer values.
+- Conflicting year information.
+- Duplicate advertisements in multiple areas.
+- Seller identity mismatches.
+
+Use clear verification warnings.
+
+Never silently choose an arbitrary price from conflicting records.
+
+### Historical Listing Management
+
+Preserve all 24 Phase 1 listing records and alternate source references.
+
+Do not count previously advertised records as current inventory.
+
+Keep inaccessible or inconsistent records in the review queue.
+
+### Scheduled Synchronization
+
+Create an optional synchronization architecture only for authorized data sources.
+
+Support:
+
+- Manual Sync.
+- Last successful sync.
+- Import job history.
+- Records discovered.
+- Records updated.
+- Records requiring review.
+- Sync errors.
+- Retry with rate limiting.
+
+Automatic synchronization must remain disabled until authorized access and platform terms have been confirmed.
+
+Do not claim complete import of the reported 218 listings without actual successful verification.
+
+---
+
+## 13. CLOUD MEDIA LIBRARY
+
+Replace browser-only image persistence with production object storage after configuration.
+
+Create a complete media management system for:
+
+- Vehicle photos.
+- Vehicle videos.
+- Showroom photographs.
+- Business logos.
+- Website banners.
+- Promotional creatives.
+- Authorized Instagram content.
+- Authorized Facebook content.
+- Car walkaround videos.
+
+Implement:
+
+- Drag-and-drop uploads.
+- Multiple file selection.
+- Upload progress.
+- File validation.
+- Image preview.
+- Image compression.
+- Responsive thumbnails.
+- WebP conversion where supported.
+- Gallery reordering.
+- Cover photo selection.
+- Media search.
+- Media categories.
+- Alt text editing.
+- Media usage tracking.
+- Duplicate detection.
+- Safe deletion.
+
+Suggested storage structure:
+
+branding/
+vehicles/{vehicleId}/original/
+vehicles/{vehicleId}/optimized/
+vehicles/{vehicleId}/thumbnails/
+showroom/
+banners/
+videos/
+private-documents/
+
+Separate private ownership and documentation files from publicly accessible vehicle media.
+
+Use secure access controls.
+
+Validate file size, file type and actual uploaded content.
+
+Avoid accepting executable content.
+
+Never publish unapproved private documents.
+
+### Original Vehicle Photography Rules
+
+Use the original photo references preserved from Phase 1.
+
+Only publish images when the dealership or relevant rights holder has authorized their use.
+
+Never remove third-party watermarks.
+
+Never generate artificial used-car condition photographs.
+
+Never substitute another vehicle's photographs.
+
+If a specific vehicle's photos are unavailable, display the existing professional placeholder.
+
+Maintain a media permission and provenance record for every asset.
+
+---
+
+## 14. ADVANCED CUSTOMER CRM
+
+Create a permanent customer lead management system.
+
+Lead sources:
+
+- Vehicle enquiry.
+- Request callback.
+- Test drive.
+- Sell car.
+- Exchange.
+- Finance.
+- General contact.
+- WhatsApp interaction, when attributable.
+- Facebook campaign.
+- Instagram campaign.
+- Google campaign.
+- Organic website visit.
+- Authorized Meta Instant Form import.
+- Manual dealership entry.
+
+### Customer Information
+
+Capture only necessary customer information:
+
+- Full name.
+- Phone number.
+- Optional email.
+- City.
+- Interested vehicle.
+- Budget range.
+- Enquiry type.
+- Preferred contact method.
+- Message.
+- Consent.
+- Lead source.
+- Assigned sales executive.
+- Follow-up date.
+- Creation timestamp.
+
+### CRM Pipeline
+
+New → Assigned → Contacted → Interested → Test Drive Scheduled → Negotiation → Converted or Lost.
+
+Also support:
+
+- Callback Requested.
+- Follow-Up Pending.
+- Not Reachable.
+- Closed.
+
+### Lead Management Features
+
+- List view.
+- Kanban pipeline.
+- Search.
+- Advanced filters.
+- Priority.
+- Lead assignment.
+- Bulk assignment.
+- Internal notes.
+- Contact activity timeline.
+- Follow-up reminders.
+- Lead duplication detection.
+- Related vehicle information.
+- Appointment management.
+- Lead conversion records.
+- Lead source attribution.
+- CSV export.
+- Authorized manual import.
+
+### Lead Detail Page
+
+Display:
+
+- Customer information.
+- Interested car.
+- Advertised price.
+- Enquiry history.
+- Assigned executive.
+- Call action.
+- Configured WhatsApp action.
+- Follow-up schedule.
+- Internal notes.
+- Status timeline.
+- Related appointments.
+- Conversion history.
+
+Do not allow unauthorized staff to access unrelated customer records.
+
+Do not store customer personal information in unrestricted browser storage.
+
+---
+
+## 15. META INSTANT FORM LEAD INTEGRATION
+
+Prepare integration with the dealership's authorized Meta Business assets.
+
+Create a Meta integration configuration page.
+
+Support future connections for:
+
+- Facebook Page.
+- Meta Ad Account.
+- Instant Forms.
+- Authorized access tokens.
+- Webhook configuration.
+- Lead import permissions.
+
+If the dealership grants the required permissions, implement an authorized integration using supported Meta APIs and webhooks.
+
+Import permitted Meta leads into the same customer CRM.
+
+Capture:
+
+- Meta lead ID.
+- Form ID.
+- Campaign ID, when available.
+- Ad set ID, when available.
+- Ad ID, when available.
+- Lead creation time.
+- Customer-provided fields.
+- Source platform.
+- Import status.
+
+Prevent duplicate imports using Meta lead IDs.
+
+Verify webhook authenticity using the applicable platform mechanism.
+
+Protect access tokens and webhook secrets.
+
+Provide CSV-based lead import as a fallback.
+
+Do not invent a connected Facebook Page ID.
+
+Do not claim Meta lead synchronization is active until configured and tested.
+
+---
+
+## 16. TEST DRIVE AND APPOINTMENT MANAGEMENT
+
+Implement a production booking request system.
+
+Customer selects:
+
+- Preferred vehicle.
+- Preferred appointment date.
+- Preferred time.
+- Name.
+- Phone.
+- Optional message.
+
+Use Asia/Kolkata timezone.
+
+Restrict selectable time windows to configured dealership hours.
+
+Support:
+
+- Booking request.
+- Admin confirmation.
+- Rescheduling.
+- Cancellation.
+- Completion.
+- Appointment notes.
+- Assigned staff member.
+- Calendar view.
+- Daily appointment list.
+
+Statuses:
+
+Requested, Confirmed, Rescheduled, Completed, Cancelled, No Show.
+
+Prevent conflicting confirmed appointments based on configurable showroom and vehicle capacity.
+
+Use server-side validation to avoid double booking.
+
+Do not describe a requested appointment as confirmed.
+
+Display:
+
+Your test-drive request has been received. The dealership will confirm the appointment.
+
+Only show this success message after successful persistent submission.
+
+---
+
+## 17. SELL YOUR CAR MANAGEMENT
+
+Create a production used-car acquisition enquiry system.
+
+Customer submission fields:
+
+- Name.
+- Phone.
+- Email, optional.
+- City.
+- Brand.
+- Model.
+- Variant.
+- Manufacturing year.
+- Registration year.
+- Fuel.
+- Transmission.
+- Kilometres.
+- Ownership count.
+- Expected price.
+- Vehicle condition.
+- Authorized photo upload.
+- Preferred assessment date.
+
+Admin workflow:
+
+New Request → Contacted → Assessment Scheduled → Inspected → Offer Proposed → Accepted or Rejected → Completed.
+
+Allow staff to:
+
+- Assign request.
+- Add assessment notes.
+- Enter a dealer-proposed valuation.
+- Schedule inspection.
+- Update status.
+- Record negotiated price.
+- Convert an approved acquired vehicle into an inventory draft.
+
+Never automatically generate a guaranteed market valuation.
+
+Never publish customer-submitted photographs without appropriate permission.
+
+---
+
+## 18. CAR EXCHANGE MANAGEMENT
+
+Create a complete vehicle exchange module.
+
+Customer provides:
+
+- Existing vehicle information.
+- Expected exchange value.
+- Desired purchase vehicle.
+- Contact details.
+- Preferred showroom visit.
+
+Admin can:
+
+- Review the existing vehicle.
+- Assign an executive.
+- Record inspection findings.
+- Enter approved exchange valuation.
+- Calculate approximate price difference.
+- Schedule appointment.
+- Update request status.
+- Convert request into a sales opportunity.
+
+Support an indicative exchange calculation.
+
+Clearly distinguish the estimate from a confirmed exchange offer.
+
+---
+
+## 19. FINANCE AND EMI MANAGEMENT
+
+Preserve the existing Phase 1 EMI calculator.
+
+Verify calculations using the standard reducing-balance formula.
+
+Handle zero-interest calculations correctly.
+
+Create persistent finance enquiries.
+
+Include:
+
+- Interested vehicle.
+- Vehicle price.
+- Down payment.
+- Estimated loan amount.
+- Illustrative interest rate.
+- Loan tenure.
+- Estimated EMI.
+- Customer name.
+- Contact number.
+- Contact consent.
+
+Create admin management for:
+
+- New finance enquiries.
+- Assigned executive.
+- Follow-up.
+- Status.
+- Customer notes.
+
+Do not claim guaranteed loan approval.
+
+Do not invent bank or NBFC partnerships.
+
+Do not collect Aadhaar, PAN, bank details or financial documents through unsecured forms.
+
+Any future financing partner integration must use authorized secure processes.
+
+---
+
+## 20. COMPLETE WEBSITE CMS
+
+Replace local Phase 1 content settings with persistent content management.
+
+Allow authorized administrators to edit:
+
+- Main website logo.
+- Favicon.
+- Business name.
+- Tagline.
+- Hero headline.
+- Hero description.
+- Hero banners.
+- Homepage sections.
+- Featured cars.
+- Vehicle categories.
+- Popular brands.
+- About page.
+- Service descriptions.
+- Gallery.
+- FAQ.
+- Contact information.
+- Showroom details.
+- Opening hours.
+- Google Maps URLs.
+- Social media links.
+- Footer.
+- Privacy policy.
+- Terms and conditions.
+- Disclaimer.
+- SEO metadata.
+
+Create:
+
+- Draft and published states.
+- Preview before publish.
+- Content version history.
+- Rollback capability where supported.
+- Update timestamps.
+- Content editor audit records.
+
+Preserve the existing public website visual design.
+
+Do not allow arbitrary unsafe HTML or script injection through CMS fields.
+
+---
+
+## 21. PROMOTIONAL BANNERS AND INDIAN FESTIVAL CAMPAIGNS
+
+Create a configurable promotional management module.
+
+Allow administrators to create approved campaigns for:
+
+- Diwali.
+- Dhanteras.
+- Holi.
+- Independence Day.
+- Republic Day.
+- New Year.
+- Weekend showroom events.
+- Seasonal car buying campaigns.
+
+Campaign settings:
+
+- Campaign title.
+- Banner image.
+- Headline.
+- Supporting text.
+- CTA.
+- Relevant vehicles.
+- Start date.
+- Expiry date.
+- Desktop image.
+- Mobile image.
+- Target landing page.
+- Publication status.
+
+Automatically remove expired promotional banners.
+
+Do not fabricate discounts, limited stock claims or special prices.
+
+Promotional claims must be approved by the dealership.
+
+Use a premium automotive style consistent with red, saffron gold, white and charcoal branding.
+
+---
+
+## 22. SOCIAL MEDIA MANAGEMENT
+
+Configure Instagram using:
+
+https://www.instagram.com/mt_car_deals_/
+
+Create editable settings for:
+
+- Instagram URL.
+- Facebook Page URL.
+- YouTube channel URL.
+- WhatsApp contact.
+- Google Business Profile.
+- OLX.
+- CarWale.
+
+Keep unverified Facebook and YouTube URLs empty until confirmed.
+
+Support authorized:
+
+- Instagram post embeds.
+- Instagram reels.
+- Facebook post embeds.
+- YouTube videos.
+- Vehicle walkaround videos.
+- Social gallery.
+- Vehicle sharing.
+
+Use supported platform embed methods or authorized APIs.
+
+Do not fabricate social media posts.
+
+Do not generate fake views, likes, followers or comments.
+
+If integrations are unavailable, preserve functional external profile links.
+
+---
+
+## 23. GOOGLE BUSINESS PROFILE AND MAPS
+
+Preserve the supplied Google Place ID:
+
+ChIJtf-bXwBXmTkR3nN4unfIaaY
+
+Implement:
+
+- Responsive showroom map.
+- Get Directions.
+- Google Business Profile link.
+- Read Reviews on Google.
+- Business location.
+- Configurable business hours.
+
+If the dealership authorizes a Google Places API integration:
+
+- Retrieve permitted business data.
+- Retrieve permitted rating and review information.
+- Display required source attribution.
+- Follow applicable caching and display requirements.
+
+Do not scrape Google reviews.
+
+Do not create fake testimonials.
+
+Do not display a historical rating as a current live rating.
+
+Maintain a map fallback if the external embed fails.
+
+---
+
+## 24. WHATSAPP CONTACT AND COMMUNICATION SYSTEM
+
+After dealer confirmation, enable vehicle-specific WhatsApp enquiry actions.
+
+Example message:
+
+Hello MT Motors, I am interested in the [Vehicle Name and Model Year], advertised at [Price]. Please confirm availability, vehicle condition and the final price.
+
+Support configurable message templates for:
+
+- Vehicle enquiries.
+- Test drive requests.
+- Sell car enquiries.
+- Exchange enquiries.
+- Finance enquiries.
+- Showroom visits.
+- Callback requests.
+
+Only open WhatsApp following an explicit user action.
+
+Do not automatically send messages without approved API access and applicable consent.
+
+### Optional WhatsApp Business API
+
+Prepare integration interfaces for:
+
+- Authorized business phone number.
+- Official access credentials.
+- Approved message templates.
+- Customer consent.
+- Delivery status.
+- Notification logs.
+
+Do not claim WhatsApp Business API is connected if credentials are missing.
+
+Respect applicable messaging windows and template requirements.
+
+---
+
+## 25. NOTIFICATION SYSTEM
+
+Create a configurable notification architecture.
+
+Notification types:
+
+- New vehicle enquiry.
+- New customer lead.
+- Test drive requested.
+- Test drive confirmed.
+- New sell car request.
+- New exchange request.
+- Finance enquiry.
+- Follow-up due.
+- Vehicle reserved.
+- Vehicle sold.
+- Import completed.
+- Source verification required.
+
+Support:
+
+- In-app notifications.
+- Email notifications through an approved provider.
+- Optional authorized WhatsApp notifications.
+
+Create notification records with:
+
+- Recipient.
+- Notification type.
+- Related record ID.
+- Delivery channel.
+- Status.
+- Created timestamp.
+- Sent timestamp.
+- Error message.
+- Retry count.
+
+Use controlled retries.
+
+Prevent duplicate notifications.
+
+Only send real notifications after explicit activation and successful configuration.
+
+If delivery fails, retain the underlying customer lead or appointment record.
+
+Do not report notifications as delivered unless confirmed.
+
+---
+
+## 26. META PIXEL AND CONVERSIONS API
+
+Prepare a professional marketing measurement integration.
+
+Create admin settings for:
+
+- Meta Pixel ID.
+- Meta Conversions API enablement.
+- Server-side access token configuration.
+- Event enablement.
+- Consent settings.
+- Integration test mode.
+
+Implement standard Meta events where appropriate:
+
+- PageView.
+- ViewContent.
+- Search.
+- AddToWishlist.
+- Contact.
+- Lead.
+- Schedule.
+
+Implement custom events where necessary:
+
+- CompareVehicle.
+- ClickToCall.
+- WhatsAppClick.
+- SellCarEnquiry.
+- ExchangeCarEnquiry.
+- FinanceEnquiry.
+- ShowroomDirections.
+
+For vehicle content events, include appropriate non-sensitive attributes such as:
+
+- Internal vehicle ID.
+- Vehicle category.
+- Brand.
+- Currency.
+- Advertised value, when valid.
+
+Fire Lead only after a valid production enquiry is successfully saved.
+
+Do not treat a button click as a successful lead.
+
+Implement browser/server event deduplication using consistent event IDs.
+
+Never expose the Conversions API access token in frontend code.
+
+Do not send raw customer phone numbers or email addresses through ordinary event parameters.
+
+Use permitted matching fields only when authorized, required and processed according to applicable platform requirements.
+
+Disable live marketing tracking in private demo mode.
+
+---
+
+## 27. GOOGLE ANALYTICS 4 AND GOOGLE TAG MANAGER
+
+Create configurable integrations for:
+
+- Google Analytics 4.
+- Google Tag Manager.
+- Google Search Console verification.
+
+Track meaningful events:
+
+- Vehicle list view.
+- Vehicle details view.
+- Vehicle search.
+- Filter usage.
+- Saved vehicle.
+- Vehicle comparison.
+- Form started.
+- Successful lead submission.
+- Phone click.
+- WhatsApp click.
+- Directions click.
+- Test-drive request.
+- Sell car request.
+- Finance enquiry.
+
+Implement standard GA4 event names where applicable and custom events where necessary.
+
+Do not send personally identifiable information to GA4.
+
+Support UTM attribution:
+
+- utm_source.
+- utm_medium.
+- utm_campaign.
+- utm_content.
+- utm_term.
+
+Preserve permitted campaign attribution in CRM records.
+
+Capture permitted advertising click identifiers where appropriate and consented.
+
+Support privacy-aware tracking configuration.
+
+Only activate analytics after approval.
+
+---
+
+## 28. AUTOMOTIVE MARKETING LANDING PAGES
+
+Create reusable campaign landing page templates.
+
+Pages:
+
+/used-cars-lucknow
+
+/second-hand-cars-aliganj
+
+/cars-under-3-lakh
+
+/cars-under-5-lakh
+
+/cars-under-8-lakh
+
+/cars-under-10-lakh
+
+/used-suv-cars-lucknow
+
+/used-cng-cars-lucknow
+
+/automatic-cars-lucknow
+
+/family-cars-lucknow
+
+/luxury-used-cars-lucknow
+
+/sell-your-car-lucknow
+
+/book-test-drive-lucknow
+
+Each page must contain:
+
+- Original location-focused content.
+- Relevant database-driven vehicle inventory.
+- Campaign headline.
+- Relevant banner.
+- Lead form.
+- Vehicle details links.
+- Call action.
+- Configured WhatsApp action.
+- Trustworthy business information.
+- Google Maps directions.
+- Correct SEO metadata.
+
+Do not create thin or duplicate pages solely for search engine ranking.
+
+Only index pages that contain useful, meaningful content.
+
+Handle categories with no available vehicles honestly.
+
+---
+
+## 29. ADVANCED LOCAL SEO
+
+Prepare production SEO for:
+
+- MT Motors Lucknow.
+- MT Car Deals Lucknow.
+- Second Hand Cars in Lucknow.
+- Used Car Dealers in Aliganj.
+- Pre-Owned Cars in Lucknow.
+- Used Cars in Purania.
+- Buy Used Cars in Lucknow.
+- Sell Used Cars in Lucknow.
+- Affordable Used Cars in Lucknow.
+
+Implement:
+
+- Unique page titles.
+- Meta descriptions.
+- Canonical URLs.
+- Dynamic XML sitemap.
+- Robots.txt.
+- Open Graph tags.
+- Social sharing images.
+- Breadcrumb navigation.
+- Human-readable vehicle URLs.
+- Proper redirects.
+- Image alt text.
+- Internal linking.
+- Structured heading hierarchy.
+- Mobile-friendly content.
+
+Structured data:
+
+- Organization.
+- AutoDealer.
+- BreadcrumbList.
+- Vehicle or Product where appropriate.
+- Valid Offer information for approved current inventory.
+
+Do not create fabricated review markup.
+
+Do not create offers for sold, unverified or unavailable vehicles.
+
+Use server rendering or prerendering for important public routes where supported by the deployment architecture.
+
+Keep the admin panel and private customer records excluded from indexing.
+
+Keep private preview noindex settings active until client approval.
+
+Remember that robots.txt and noindex do not provide access control.
+
+---
+
+## 30. BUSINESS REPORTS AND SALES ANALYTICS
+
+Create a reporting module using actual database information.
+
+Reports:
+
+### Inventory Reports
+
+- Available stock.
+- Reserved stock.
+- Sold stock.
+- Stock by brand.
+- Stock by price range.
+- Stock by fuel type.
+- Stock age.
+- Vehicle status history.
+- Vehicle price history.
+- Pending verification.
+- Missing media.
+
+### Lead Reports
+
+- Total enquiries.
+- Leads by source.
+- Leads by vehicle.
+- Leads by budget.
+- Lead status distribution.
+- Lead conversion rate.
+- Average lead response time.
+- Follow-up completion.
+- Lost lead reasons.
+
+### Staff Reports
+
+- Assigned leads.
+- Contacted leads.
+- Pending follow-ups.
+- Scheduled appointments.
+- Converted leads.
+- Response performance.
+
+### Marketing Reports
+
+- Campaign attribution.
+- Leads by UTM campaign.
+- Website enquiry conversions.
+- Authorized imported Meta leads.
+- Cost per lead when verified advertising spend is available.
+
+Do not fabricate cost per lead without actual spend and lead data.
+
+### Reporting Features
+
+- Date range filters.
+- Search.
+- Sorting.
+- CSV export.
+- Print-friendly reports.
+- Downloadable report data.
+
+Protect customer information in exports through role-based permissions.
+
+---
+
+## 31. SECURITY AND PRIVACY
+
+Perform a complete production security review.
+
+Implement:
+
+- Server-side input validation.
+- Authentication.
+- Role-based authorization.
+- Firestore security rules.
+- Storage security rules.
+- Rate limiting.
+- Spam protection.
+- Secure file uploads.
+- Safe URL validation.
+- XSS protection.
+- Secure HTTP headers where supported.
+- Restricted administrative operations.
+- Protected customer information.
+- Safe error responses.
+- Audit logging.
+- Secret management.
+
+For URL-based inventory import, protect server-side requests against SSRF.
+
+Restrict server-side requests to approved domains.
+
+Reject private network destinations and unsafe redirect targets.
+
+Do not expose administrative APIs to unauthenticated users.
+
+Do not allow unrestricted public Firestore writes.
+
+Public customer forms should submit through appropriately validated and rate-limited endpoints.
+
+Do not allow direct public reads of customer records.
+
+### Privacy Management
+
+Implement:
+
+- Customer consent records.
+- Configurable data retention.
+- Customer information access controls.
+- Customer data deletion workflow.
+- Secure export procedures.
+- Privacy policy configuration.
+- Tracking preferences.
+
+Prepare policies for review against applicable Indian privacy and business requirements.
+
+Do not claim legal compliance has been independently certified.
+
+---
+
+## 32. BACKUP AND RECOVERY
+
+Create a documented backup strategy.
+
+Include:
+
+- Firestore export procedures.
+- Inventory CSV and JSON exports.
+- Authorized media backup procedures.
+- Website settings export.
+- Content backup.
+- CRM backup access controls.
+- Recovery instructions.
+
+Support scheduled backups only after configuration and approval of the required infrastructure and costs.
+
+Create a recovery testing procedure.
+
+Do not claim backups are running automatically unless confirmed.
+
+Ensure backups containing personal information are protected.
+
+---
+
+## 33. PERFORMANCE OPTIMIZATION
+
+Optimize the existing website without sacrificing its visual quality.
+
+Implement:
+
+- Responsive images.
+- Image compression.
+- Lazy loading.
+- Route-level code splitting.
+- Efficient database queries.
+- Paginated vehicle inventory.
+- Paginated customer records.
+- Cached public configuration where appropriate.
+- Optimized fonts.
+- Stable layout.
+- Loading skeletons.
+- Error boundaries.
+- Useful empty states.
+
+Avoid excessive real-time database listeners.
+
+Avoid downloading the entire CRM or inventory database unnecessarily.
+
+Maintain accessible keyboard navigation and sufficient colour contrast.
+
+Ensure the website remains usable on typical Indian mobile connections.
+
+Optimize Core Web Vitals where supported.
+
+Measure actual performance instead of inventing benchmark scores.
+
+---
+
+## 34. DEVELOPMENT, DEMO AND PRODUCTION MODES
+
+Maintain distinct application modes.
+
+### Demo Mode
+
+- Local or isolated synthetic data.
+- Clearly labelled demo administration.
+- No real customer data.
+- No real notifications.
+- No live analytics.
+- No public indexing.
+- No production billing activation.
+
+### Staging Mode
+
+- Authorized test infrastructure.
+- Test authentication.
+- Synthetic customer data.
+- Integration testing.
+- Restricted access.
+- No public indexing.
+
+### Production Mode
+
+- Secure administrator authentication.
+- Persistent production database.
+- Approved vehicle inventory.
+- Authorized vehicle media.
+- Approved business contact information.
+- Customer consent.
+- Configured notification services.
+- Approved analytics.
+- Production security rules.
+
+Prevent accidental activation of real communications in demo and staging modes.
+
+Do not silently fall back to demo storage when production data submission fails.
+
+Display a clear error and allow a safe retry.
+
+---
+
+## 35. COMPLETE QUALITY ASSURANCE
+
+Test all existing Phase 1 functionality after the backend upgrade.
+
+### Public Website Tests
+
+- Homepage.
+- Navigation.
+- Car search.
+- Brand filters.
+- Price filters.
+- Fuel filters.
+- Transmission filters.
+- Sorting.
+- Vehicle gallery.
+- Vehicle details.
+- Compare cars.
+- Saved cars.
+- EMI calculator.
+- English/Hindi switching.
+- Contact forms.
+- Test drive requests.
+- Sell car requests.
+- Exchange requests.
+- Finance requests.
+- Google Maps.
+- Correct Instagram URL.
+
+### Admin Tests
+
+- Login.
+- Logout.
+- Password reset.
+- Role permissions.
+- User management.
+- Inventory CRUD.
+- Image upload.
+- Price updates.
+- Vehicle status changes.
+- Import validation.
+- Duplicate detection.
+- Lead assignment.
+- CRM status updates.
+- Follow-up management.
+- Appointment scheduling.
+- CMS updates.
+- Report generation.
+- CSV export.
+
+### Security Tests
+
+- Unauthenticated API access.
+- Unauthorized admin access.
+- Cross-role access.
+- Customer data access restrictions.
+- Storage permissions.
+- Unsafe uploads.
+- Invalid form input.
+- Malicious URLs.
+- Rate limiting.
+- Secret exposure.
+- Database rule enforcement.
+
+### Integration Tests
+
+- Firebase connection.
+- Persistent database writes.
+- Media uploads.
+- Email notifications.
+- WhatsApp integration, when configured.
+- Meta lead import, when configured.
+- Meta Pixel.
+- Conversions API.
+- GA4.
+
+Use synthetic test records.
+
+Prevent actual customer messages from being sent during testing.
+
+Do not claim tests passed if they were not executed.
+
+### Responsive Testing
+
+Test at:
+
+360px, 390px, 414px, 768px, 1024px, 1440px and 1920px.
+
+Ensure:
+
+- No horizontal overflow.
+- No broken components.
+- No console errors.
+- No unresolved TypeScript errors.
+- No build errors.
+- No dead buttons.
+- No incorrect vehicle photo associations.
+- No incorrect price formatting.
+
+Run the production build.
+
+Fix all reproducible critical and high-priority issues.
+
+---
+
+## 36. GITHUB AND DEPLOYMENT PREPARATION
+
+Prepare the application for source control and deployment.
+
+Create:
+
+- README.md.
+- .gitignore.
+- .env.example.
+- Installation instructions.
+- Local development instructions.
+- Build instructions.
+- Firebase setup documentation.
+- Database migration scripts.
+- Firestore security rules.
+- Firestore index configuration.
+- Storage security rules.
+- Deployment configuration.
+- Backup and recovery documentation.
+- Test documentation.
+
+Ensure that:
+
+- .env files are excluded from Git.
+- Private credentials are excluded.
+- Build artifacts are excluded where appropriate.
+- Source code is organized.
+- Dependencies are documented.
+- Environment requirements are documented.
+
+Prepare GitHub export or repository integration where supported.
+
+Do not claim GitHub push or deployment success unless verified.
+
+Prepare instructions for:
+
+- Cloud Run deployment.
+- Custom domain connection.
+- DNS configuration.
+- SSL verification.
+- Environment variable configuration.
+- Authorized administrator provisioning.
+- Database initialization.
+- Production data migration.
+- Rollback.
+
+Use a private staging deployment for review when authorized.
+
+Do not publish the dealership website publicly without approval.
+
+---
+
+## 37. ADMIN DOCUMENTATION AND CLIENT HANDOVER
+
+Create a professional dealership admin user guide.
+
+Explain:
+
+- How to log in.
+- How to add a vehicle.
+- How to edit a vehicle.
+- How to upload photographs.
+- How to change car prices.
+- How to feature a vehicle.
+- How to mark a vehicle as sold.
+- How to import inventory.
+- How to review conflicting records.
+- How to manage customer leads.
+- How to assign leads.
+- How to schedule follow-ups.
+- How to confirm a test drive.
+- How to update website banners.
+- How to update business details.
+- How to update the official logo.
+- How to configure social links.
+- How to view reports.
+- How to export inventory.
+- How to export authorized CRM records.
+
+Create separate technical documentation for the developer.
+
+The handover must clearly distinguish implemented features from features awaiting external services.
+
+---
+
+## 38. IMPLEMENTATION SEQUENCE
+
+Complete Phase 2 in the following order.
+
+### Stage A — Existing Project Audit
+
+- Inspect Phase 1.
+- Repair existing issues.
+- Preserve branding.
+- Preserve data.
+- Confirm existing routes and functionality.
+
+### Stage B — Backend Foundation
+
+- Production configuration.
+- Firebase interfaces.
+- Database schemas.
+- Security rules.
+- Repository implementations.
+- Authentication.
+- Staff roles.
+
+### Stage C — Inventory and Media
+
+- Database migration.
+- Persistent vehicle CRUD.
+- Vehicle lifecycle.
+- Cloud media library.
+- Source import centre.
+- Verification queue.
+
+### Stage D — Business Management
+
+- Permanent CRM.
+- Lead assignment.
+- Follow-ups.
+- Test drives.
+- Sell car.
+- Exchange.
+- Finance.
+- Notifications.
+- Reports.
+
+### Stage E — CMS and Integrations
+
+- Website CMS.
+- Business settings.
+- Social media.
+- Google Maps.
+- Meta lead integration.
+- Meta Pixel.
+- Conversions API.
+- GA4.
+- Campaign landing pages.
+
+### Stage F — Production Readiness
+
+- Security testing.
+- Performance optimization.
+- Responsive testing.
+- Build testing.
+- Backup documentation.
+- Deployment preparation.
+- Client handover.
+
+If a feature requires external credentials, implement the supported components and mark the remaining integration as pending.
+
+Do not stop the entire development process because one external service is unavailable.
+
+Do not create multiple disconnected applications.
+
+---
+
+## 39. FINAL PRODUCTION ACCEPTANCE CRITERIA
+
+The project may be described as production-ready only when the relevant production requirements have been implemented and tested.
+
+Required conditions:
+
+- Existing Phase 1 website preserved.
+- Correct Instagram username.
+- Secure admin authentication.
+- Enforced staff permissions.
+- Persistent database.
+- Working inventory CRUD.
+- Approved vehicle publication workflow.
+- Authorized vehicle photo management.
+- Functional customer CRM.
+- Persistent customer enquiries.
+- Working appointment requests.
+- Working CMS.
+- Protected customer data.
+- Working mobile and desktop layouts.
+- Correct SEO configuration.
+- No known critical security errors.
+- Successful production build.
+- Tested database and storage rules.
+- Configured deployment environment.
+- Approved legal and business content.
+- Dealer confirmation of production contact details.
+- Dealer confirmation of published inventory.
+
+External integrations must be separately classified as tested, pending or unavailable.
+
+Do not describe the application as fully operational if required production credentials are missing.
+
+---
+
+## 40. FINAL IMPLEMENTATION REPORT
+
+At the end of Phase 2, provide a detailed implementation report using the following categories.
+
+### A. Implemented and Successfully Tested
+
+List actual working features and tests executed.
+
+### B. Existing Phase 1 Functionality Preserved
+
+Identify original website components that remain operational.
+
+### C. Database and Authentication Status
+
+State the actual connection status, configured environment and security test results.
+
+### D. Inventory Import Report
+
+Report:
+
+- Total source records.
+- Successfully imported records.
+- Unique vehicle records.
+- Duplicates.
+- Pending review.
+- Inaccessible sources.
+- Unconfirmed availability.
+- Conflicting prices.
+- Missing photographs.
+- Media permission status.
+
+### E. External Integration Status
+
+Report the actual status of:
+
+- Firebase.
+- Cloud storage.
+- Google Maps.
+- Meta Instant Forms.
+- WhatsApp Business API.
+- Email notifications.
+- Meta Pixel.
+- Meta Conversions API.
+- Google Analytics.
+- Hosting.
+- Custom domain.
+
+### F. Pending Dealer Confirmation
+
+Include:
+
+- Official commercial logo.
+- Exact Facebook Page URL.
+- Registered WhatsApp number.
+- Business contact confirmation.
+- Current vehicle availability.
+- Vehicle prices.
+- Full inventory access.
+- Vehicle photo usage permissions.
+- Business and legal information.
+
+### G. Production Deployment Checklist
+
+List completed and incomplete deployment requirements.
+
+### H. Remaining Blockers
+
+Clearly explain unavailable credentials, unsupported capabilities, inaccessible external sources or other unresolved problems.
+
+### I. Client Handover
+
+Provide user guides, configuration documentation and remaining activation instructions.
+
+---
+
+# FINAL EXECUTION COMMAND
+
+Start Phase 2 implementation now.
+
+First inspect the complete existing MT MOTORS & MT CAR DEALS Phase 1 application.
+
+Preserve the existing website design, proposed branding, corrected Instagram information, vehicle source records and working public features.
+
+Upgrade the existing project into a secure full-stack dealership management platform.
+
+Implement persistent database architecture, secure authentication, role-based access, inventory management, authorized media storage, customer CRM, test-drive appointments, sell car and exchange management, production CMS, marketing integration interfaces and reporting.
+
+Do not merely generate a development plan.
+
+Do not rebuild the entire website unnecessarily.
+
+Do not invent inventory, prices, photographs, reviews, external API capabilities or successful integration results.
+
+Do not activate paid services without approval.
+
+Run the application, execute supported tests, repair reproducible errors and prepare the project for authorized production deployment.
+
+Deliver the most complete genuinely functional Phase 2 implementation supported by the existing environment.
+
+Maintain professional quality, accurate business information, secure architecture and a premium Indian automotive user experience throughout the project.
